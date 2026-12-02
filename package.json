@@ -3,7 +3,7 @@
     "workbox-build": "^7.4.1"
   },
   "devDependencies": {
-    "@mermaid-js/mermaid-cli": "^11.17.1"
+    "@mermaid-js/mermaid-cli": "^12.2.0"
   },
   "overrides": {
     "workbox-build": {
